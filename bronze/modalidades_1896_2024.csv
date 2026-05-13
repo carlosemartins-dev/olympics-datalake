@@ -1,0 +1,674 @@
+ano,temporada,modalidade,qtd_eventos,qtd_atletas,qtd_nocs,fonte,observacao
+1896,Summer,Athletics,12,63,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Cycling,6,19,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Fencing,3,15,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Gymnastics,8,28,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Shooting,5,38,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Swimming,4,13,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Tennis,2,13,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Weightlifting,2,7,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1896,Summer,Wrestling,1,5,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Archery,8,23,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Athletics,23,119,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Basque Pelota,1,2,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Cricket,1,24,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Croquet,3,10,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Cycling,3,72,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Equestrianism,5,58,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Fencing,7,260,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Football,1,35,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Golf,2,22,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Gymnastics,1,135,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Polo,1,20,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Rowing,4,99,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Rugby,1,47,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Sailing,8,96,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Shooting,8,72,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Swimming,7,76,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Tennis,4,26,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Tug-Of-War,1,12,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1900,Summer,Water Polo,1,53,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Archery,6,29,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Athletics,24,116,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Boxing,7,18,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Cycling,7,18,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Diving,1,5,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Fencing,5,11,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Football,1,36,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Golf,2,77,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Gymnastics,12,121,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Lacrosse,1,36,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Roque,1,4,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Rowing,5,44,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Swimming,10,32,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Tennis,2,36,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Tug-Of-War,1,30,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Water Polo,1,21,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Weightlifting,2,5,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1904,Summer,Wrestling,7,42,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Athletics,21,233,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Cycling,6,45,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Diving,1,24,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Fencing,8,62,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Football,1,45,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Gymnastics,4,104,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Rowing,6,167,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Shooting,12,68,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Swimming,4,43,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Tennis,4,27,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Tug-Of-War,1,32,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Weightlifting,2,13,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1906,Summer,Wrestling,4,36,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Archery,3,57,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Athletics,26,431,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Boxing,5,42,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Cycling,6,97,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Diving,2,39,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Fencing,4,131,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Figure Skating,4,21,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Football,1,72,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Gymnastics,2,325,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Hockey,1,68,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Jeu De Paume,1,11,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Lacrosse,1,24,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Motorboating,3,14,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Polo,1,12,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Racquets,2,7,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Rowing,4,81,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Rugby,1,30,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Sailing,4,64,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Shooting,15,215,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Swimming,6,100,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Tennis,6,50,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Tug-Of-War,1,40,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Water Polo,1,28,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1908,Summer,Wrestling,9,115,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Art Competitions,5,33,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Athletics,30,534,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Cycling,2,123,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Diving,4,57,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Equestrianism,5,62,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Fencing,5,185,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Football,1,163,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Gymnastics,4,249,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Modern Pentathlon,1,32,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Rowing,4,184,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Sailing,4,109,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Shooting,18,284,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Swimming,9,120,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Tennis,8,80,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Tug-Of-War,1,16,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Water Polo,1,45,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1912,Summer,Wrestling,5,170,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Archery,10,30,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Art Competitions,5,11,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Athletics,29,509,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Boxing,8,116,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Cycling,6,103,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Diving,5,53,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Equestrianism,7,89,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Fencing,6,149,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Figure Skating,3,26,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Football,1,190,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Gymnastics,4,249,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Hockey,1,51,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Ice Hockey,1,60,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Modern Pentathlon,1,23,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Polo,1,17,4,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Rowing,5,136,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Rugby,1,31,2,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Sailing,10,101,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Shooting,22,236,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Swimming,10,116,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Tennis,5,75,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Tug-Of-War,1,40,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Water Polo,1,101,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Weightlifting,5,53,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1920,Summer,Wrestling,10,152,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Art Competitions,5,189,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Athletics,27,659,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Boxing,8,181,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Cycling,6,139,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Diving,5,71,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Equestrianism,5,97,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Fencing,7,240,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Football,1,279,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Gymnastics,9,72,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Modern Pentathlon,1,38,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Polo,1,24,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Rowing,7,181,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Rugby,1,54,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Sailing,3,65,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Shooting,10,258,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Swimming,11,169,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Tennis,5,124,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Water Polo,1,101,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Weightlifting,5,107,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1924,Summer,Wrestling,13,229,26,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Art Competitions,13,370,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Athletics,27,706,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Boxing,8,144,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Cycling,6,149,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Diving,4,61,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Equestrianism,6,113,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Fencing,7,259,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Football,1,219,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Gymnastics,8,144,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Hockey,1,137,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Modern Pentathlon,1,37,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Rowing,7,244,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Sailing,3,127,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Swimming,11,182,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Water Polo,1,112,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Weightlifting,5,94,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1928,Summer,Wrestling,13,166,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Alpinism,1,2,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Art Competitions,13,588,36,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Athletics,29,386,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Boxing,8,85,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Cycling,6,66,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Diving,4,28,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Equestrianism,6,31,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Fencing,7,108,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Gymnastics,11,46,7,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Hockey,1,40,3,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Modern Pentathlon,1,25,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Rowing,7,152,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Sailing,4,54,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Shooting,2,41,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Swimming,11,128,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Water Polo,1,41,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Weightlifting,5,29,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1932,Summer,Wrestling,14,79,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Aeronautics,1,1,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Alpinism,1,2,1,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Art Competitions,19,527,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Athletics,29,776,43,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Basketball,1,199,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Boxing,8,179,31,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Canoeing,9,119,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Cycling,6,175,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Diving,4,69,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Equestrianism,6,127,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Fencing,7,311,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Football,1,201,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Gymnastics,9,175,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Handball,1,105,6,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Hockey,1,167,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Modern Pentathlon,1,42,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Polo,1,21,5,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Rowing,7,314,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Sailing,4,172,26,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Shooting,3,141,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Swimming,11,248,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Water Polo,1,142,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Weightlifting,5,80,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1936,Summer,Wrestling,14,200,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Art Competitions,18,330,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Athletics,33,745,53,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Basketball,1,287,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Boxing,8,205,39,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Canoeing,9,110,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Cycling,6,188,33,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Diving,4,63,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Equestrianism,6,103,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Fencing,7,294,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Football,1,218,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Gymnastics,9,211,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Hockey,1,187,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Modern Pentathlon,1,45,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Rowing,7,310,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Sailing,4,186,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Shooting,4,188,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Swimming,11,249,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Water Polo,1,156,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Weightlifting,6,120,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1948,Summer,Wrestling,16,219,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Athletics,33,963,57,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Basketball,1,294,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Boxing,10,249,43,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Canoeing,9,159,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Cycling,6,215,36,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Diving,4,76,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Equestrianism,6,134,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Fencing,7,286,32,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Football,1,294,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Gymnastics,15,319,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Hockey,1,157,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Modern Pentathlon,2,51,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Rowing,7,404,33,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Sailing,5,227,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Shooting,7,218,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Swimming,11,319,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Water Polo,1,191,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Weightlifting,7,142,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1952,Summer,Wrestling,16,244,37,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Athletics,33,720,59,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Basketball,1,169,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Boxing,10,161,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Canoeing,9,113,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Cycling,6,161,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Diving,4,60,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Equestrianism,6,158,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Fencing,7,165,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Football,1,143,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Gymnastics,15,128,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Hockey,1,173,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Modern Pentathlon,2,40,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Rowing,7,242,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Sailing,5,154,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Shooting,7,156,37,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Swimming,13,235,33,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Water Polo,1,96,10,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Weightlifting,7,105,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1956,Summer,Wrestling,16,173,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Athletics,34,1016,72,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Basketball,1,192,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Boxing,10,281,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Canoeing,7,173,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Cycling,6,297,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Diving,4,75,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Equestrianism,5,159,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Fencing,8,344,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Football,1,235,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Gymnastics,14,254,33,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Hockey,1,236,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Modern Pentathlon,2,60,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Rowing,7,410,33,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Sailing,5,290,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Shooting,6,313,59,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Swimming,15,380,45,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Water Polo,1,150,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Weightlifting,7,172,53,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1960,Summer,Wrestling,16,324,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Athletics,36,1018,80,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Basketball,1,189,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Boxing,10,269,56,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Canoeing,7,145,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Cycling,7,303,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Diving,4,80,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Equestrianism,6,116,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Fencing,8,259,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Football,1,214,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Gymnastics,14,213,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Hockey,1,226,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Judo,4,72,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Modern Pentathlon,2,37,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Rowing,7,370,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Sailing,5,225,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Shooting,6,262,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Swimming,18,405,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Volleyball,2,179,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Water Polo,1,137,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Weightlifting,7,149,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1964,Summer,Wrestling,16,275,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Athletics,36,1029,92,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Basketball,1,191,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Boxing,11,307,65,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Canoeing,7,184,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Cycling,7,329,52,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Diving,4,81,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Equestrianism,6,125,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Fencing,8,275,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Football,1,273,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Gymnastics,14,218,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Hockey,1,253,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Modern Pentathlon,2,48,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Rowing,7,353,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Sailing,5,251,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Shooting,7,351,62,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Swimming,29,468,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Volleyball,2,206,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Water Polo,1,162,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Weightlifting,7,160,55,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1968,Summer,Wrestling,16,297,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Archery,2,95,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Athletics,38,1330,104,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Basketball,1,190,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Boxing,11,354,80,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Canoeing,11,330,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Cycling,7,359,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Diving,4,91,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Equestrianism,6,179,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Fencing,8,299,37,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Football,1,269,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Gymnastics,14,231,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Handball,1,243,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Hockey,1,263,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Judo,6,148,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Modern Pentathlon,2,59,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Rowing,7,440,35,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Sailing,4,323,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Shooting,8,397,71,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Swimming,29,532,52,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Volleyball,2,231,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Water Polo,1,176,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Weightlifting,9,188,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1972,Summer,Wrestling,20,388,49,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Archery,2,64,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Athletics,37,1006,79,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Basketball,2,213,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Boxing,11,266,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Canoeing,11,245,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Cycling,6,295,49,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Diving,4,80,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Equestrianism,6,135,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Fencing,8,281,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Football,1,202,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Gymnastics,14,176,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Handball,2,243,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Hockey,1,172,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Judo,6,136,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Modern Pentathlon,2,47,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Rowing,14,593,31,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Sailing,6,257,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Shooting,7,344,60,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Swimming,26,471,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Volleyball,2,216,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Water Polo,1,131,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Weightlifting,9,173,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1976,Summer,Wrestling,20,330,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Archery,2,67,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Athletics,38,960,70,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Basketball,2,215,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Boxing,11,271,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Canoeing,11,180,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Cycling,6,230,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Diving,4,67,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Equestrianism,6,68,11,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Fencing,8,187,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Football,1,256,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Gymnastics,14,127,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Handball,2,248,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Hockey,2,187,9,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Judo,8,182,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Modern Pentathlon,2,43,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Rowing,14,470,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Sailing,6,156,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Shooting,7,239,38,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Swimming,26,333,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Volleyball,2,204,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Water Polo,1,132,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Weightlifting,10,172,39,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1980,Summer,Wrestling,20,266,35,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Archery,2,109,35,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Athletics,41,1280,124,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Basketball,2,213,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Boxing,12,354,81,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Canoeing,12,195,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Cycling,8,359,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Diving,4,80,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Equestrianism,6,157,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Fencing,8,262,38,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Football,1,246,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Gymnastics,14,136,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Handball,2,259,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Hockey,2,286,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Judo,8,212,61,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Modern Pentathlon,2,52,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Rhythmic Gymnastics,1,33,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Rowing,14,447,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Sailing,7,300,60,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Shooting,11,460,68,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Swimming,29,494,67,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Synchronized Swimming,2,50,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Volleyball,2,208,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Water Polo,1,153,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Weightlifting,10,186,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1984,Summer,Wrestling,20,267,44,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Archery,4,146,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Athletics,42,1618,148,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Basketball,2,236,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Boxing,12,432,106,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Canoeing,12,275,32,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Cycling,9,422,62,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Diving,4,89,31,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Equestrianism,6,182,32,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Fencing,8,317,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Football,1,270,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Gymnastics,14,179,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Handball,2,281,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Hockey,2,314,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Judo,7,243,69,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Modern Pentathlon,2,65,26,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Rhythmic Gymnastics,1,39,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Rowing,14,593,38,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Sailing,8,375,60,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Shooting,13,396,66,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Swimming,31,633,77,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Synchronized Swimming,2,46,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Table Tennis,4,129,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Tennis,4,129,38,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Volleyball,2,239,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Water Polo,1,156,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Weightlifting,10,226,62,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1988,Summer,Wrestling,20,429,69,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Archery,4,136,44,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Athletics,43,1726,156,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Badminton,4,177,36,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Baseball,1,160,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Basketball,2,236,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Boxing,12,336,78,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Canoeing,16,440,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Cycling,10,451,76,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Diving,4,100,31,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Equestrianism,6,215,35,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Fencing,8,305,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Football,1,272,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Gymnastics,14,185,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Handball,2,292,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Hockey,2,314,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Judo,14,433,92,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Modern Pentathlon,2,66,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Rhythmic Gymnastics,1,42,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Rowing,14,627,45,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Sailing,10,441,68,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Shooting,13,407,83,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Swimming,31,641,92,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Synchronized Swimming,2,53,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Table Tennis,4,159,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Tennis,4,177,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Volleyball,2,231,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Water Polo,1,152,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Weightlifting,10,244,69,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1992,Summer,Wrestling,20,370,59,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Archery,4,128,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Athletics,44,2057,190,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Badminton,5,192,37,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Baseball,1,160,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Basketball,2,284,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Beach Volleyball,2,84,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Boxing,12,355,97,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Canoeing,16,451,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Cycling,14,477,68,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Diving,4,122,39,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Equestrianism,6,219,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Fencing,10,224,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Football,2,388,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Gymnastics,14,216,36,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Handball,2,300,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Hockey,2,320,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Judo,14,387,92,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Modern Pentathlon,1,32,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Rhythmic Gymnastics,2,90,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Rowing,14,608,45,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Sailing,10,458,78,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Shooting,15,419,100,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Softball,1,120,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Swimming,32,762,117,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Synchronized Swimming,1,72,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Table Tennis,4,166,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Tennis,4,176,55,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Volleyball,2,275,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Water Polo,1,153,12,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Weightlifting,10,243,77,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+1996,Summer,Wrestling,20,401,75,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Archery,4,128,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Athletics,46,2137,193,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Badminton,5,171,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Baseball,1,192,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Basketball,2,286,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Beach Volleyball,2,96,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Boxing,12,307,75,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Canoeing,16,330,47,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Cycling,18,462,55,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Diving,8,157,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Equestrianism,6,195,37,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Fencing,10,217,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Football,2,391,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Gymnastics,14,194,43,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Handball,2,323,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Hockey,2,350,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Judo,14,398,90,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Modern Pentathlon,2,48,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Rhythmic Gymnastics,2,84,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Rowing,14,547,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Sailing,11,402,69,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Shooting,17,408,103,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Softball,1,120,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Swimming,32,954,150,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Synchronized Swimming,2,101,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Table Tennis,4,171,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Taekwondo,8,102,50,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Tennis,4,182,52,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Trampolining,2,24,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Triathlon,2,100,34,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Volleyball,2,279,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Water Polo,2,231,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Weightlifting,15,246,76,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2000,Summer,Wrestling,16,314,55,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Archery,4,128,43,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Athletics,46,1995,196,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Badminton,5,172,32,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Baseball,1,191,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Basketball,2,287,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Beach Volleyball,2,96,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Boxing,11,280,72,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Canoeing,16,328,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Cycling,18,464,61,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Diving,8,129,30,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Equestrianism,6,203,38,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Fencing,10,222,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Football,2,425,22,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Gymnastics,14,196,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Handball,2,328,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Hockey,2,352,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Judo,14,384,94,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Modern Pentathlon,2,64,26,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Rhythmic Gymnastics,2,84,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Rowing,14,557,55,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Sailing,11,400,61,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Shooting,17,390,106,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Softball,1,118,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Swimming,32,937,152,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Synchronized Swimming,2,101,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Table Tennis,4,172,50,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Taekwondo,8,124,60,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Tennis,4,170,52,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Trampolining,2,32,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Triathlon,2,99,33,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Volleyball,2,283,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Water Polo,2,255,13,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Weightlifting,15,249,79,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2004,Summer,Wrestling,18,342,66,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Archery,4,128,49,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Athletics,47,2056,200,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Badminton,5,173,50,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Baseball,1,191,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Basketball,2,287,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Beach Volleyball,2,96,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Boxing,11,283,77,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Canoeing,16,330,57,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Cycling,18,508,66,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Diving,8,140,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Equestrianism,6,193,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Fencing,10,234,45,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Football,2,469,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Gymnastics,14,196,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Handball,2,343,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Hockey,2,387,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Judo,14,386,92,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Modern Pentathlon,2,72,27,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Rhythmic Gymnastics,2,95,21,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Rowing,14,555,60,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Sailing,11,400,62,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Shooting,15,390,103,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Softball,1,120,8,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Swimming,34,1022,163,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Synchronized Swimming,2,102,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Table Tennis,4,171,56,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Taekwondo,8,126,62,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Tennis,4,169,48,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Trampolining,2,32,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Triathlon,2,110,37,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Volleyball,2,283,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Water Polo,2,256,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Weightlifting,15,253,84,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2008,Summer,Wrestling,18,343,59,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Archery,4,128,55,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Athletics,47,2079,201,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Badminton,5,172,51,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Basketball,2,287,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Beach Volleyball,2,96,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Boxing,13,283,77,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Canoeing,16,332,56,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Cycling,18,501,74,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Diving,8,136,25,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Equestrianism,6,199,40,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Fencing,10,244,44,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Football,2,467,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Gymnastics,14,195,53,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Handball,2,347,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Hockey,2,387,15,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Judo,14,384,132,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Modern Pentathlon,2,72,26,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Rhythmic Gymnastics,2,95,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Rowing,14,549,58,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Sailing,10,379,63,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Shooting,15,390,108,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Swimming,34,931,167,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Synchronized Swimming,2,101,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Table Tennis,4,174,57,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Taekwondo,8,128,63,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Tennis,5,184,44,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Trampolining,2,32,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Triathlon,2,110,39,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Volleyball,2,287,18,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Water Polo,2,257,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Weightlifting,15,252,84,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2012,Summer,Wrestling,18,339,70,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Archery,4,128,56,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Athletics,47,2269,200,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Badminton,5,172,46,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Basketball,2,281,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Beach Volleyball,2,96,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Boxing,13,283,76,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Canoeing,16,330,54,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Cycling,18,513,79,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Diving,8,136,29,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Equestrianism,6,200,43,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Fencing,10,245,47,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Football,2,473,23,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Golf,2,120,41,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Gymnastics,14,196,60,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Handball,2,353,20,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Hockey,2,390,16,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Judo,14,389,136,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Modern Pentathlon,2,72,28,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Rhythmic Gymnastics,2,96,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Rowing,14,546,69,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Rugby Sevens,2,299,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Sailing,10,380,66,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Shooting,15,390,97,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Swimming,34,942,173,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Synchronized Swimming,2,102,24,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Table Tennis,4,172,56,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Taekwondo,8,126,62,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Tennis,5,196,56,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Trampolining,2,32,17,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Triathlon,2,110,42,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Volleyball,2,283,19,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Water Polo,2,258,14,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Weightlifting,15,255,92,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2016,Summer,Wrestling,18,346,66,olympics_historico,Quebra por modalidade disponível no histórico até 2016.
+2024,Summer,TOTAL_PARIS_2024,329,10500,206,olympics_paris2024 / IOC summary,Registro agregado: 329 eventos em 32 esportes; sem quebra por modalidade no CSV de medalhas usado.

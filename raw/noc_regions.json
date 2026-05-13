@@ -1,0 +1,25 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "noc_regions",
+  "camada": "raw",
+  "fonte": "Kaggle - 120 years of Olympic history: NOC regions",
+  "url_fonte": "https://www.kaggle.com/datasets/heesoo37/120-years-of-olympic-history-athletes-and-results",
+  "descricao": "Tabela auxiliar de códigos de Comitês Olímpicos Nacionais e países/regiões.",
+  "formato": "CSV",
+  "campos_principais": [
+    "NOC",
+    "region",
+    "notes"
+  ],
+  "chaves": [
+    "NOC"
+  ],
+  "granularidade": "Uma linha por código NOC.",
+  "linhas": 230,
+  "colunas": 3,
+  "qualidade_dados": {
+    "nocs_unicos": 230
+  },
+  "observacoes": "Usado para JOIN com olympics_historico.csv."
+}

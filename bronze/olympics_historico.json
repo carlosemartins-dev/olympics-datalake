@@ -1,0 +1,35 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "olympics_historico",
+  "camada": "bronze",
+  "fonte": "raw/olympics_historico.csv",
+  "url_fonte": "",
+  "descricao": "Arquivo olympics_historico convertido para Parquet.",
+  "formato": "Parquet",
+  "campos_principais": [
+    "ID",
+    "Name",
+    "Sex",
+    "Age",
+    "Height",
+    "Weight",
+    "Team",
+    "NOC",
+    "Games",
+    "Year",
+    "Season",
+    "City",
+    "Sport",
+    "Event",
+    "Medal"
+  ],
+  "chaves": [],
+  "granularidade": "Mesma granularidade da fonte raw.",
+  "linhas": 271116,
+  "colunas": 15,
+  "qualidade_dados": {
+    "duplicatas_linha": 1385
+  },
+  "observacoes": "Conversão direta do CSV bruto para Parquet, sem alteração semântica."
+}

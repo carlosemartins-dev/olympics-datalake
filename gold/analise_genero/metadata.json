@@ -1,0 +1,28 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "atletas_por_sexo_summary",
+  "camada": "gold",
+  "fonte": "bronze/atletas_por_sexo.parquet",
+  "url_fonte": "",
+  "descricao": "Evolução histórica da participação feminina e masculina nos Jogos Olímpicos de Verão.",
+  "formato": "CSV e Parquet",
+  "campos_principais": [
+    "ano",
+    "F",
+    "M",
+    "total",
+    "participacao_feminina_pct"
+  ],
+  "chaves": [
+    "ano"
+  ],
+  "granularidade": "Uma linha por ano.",
+  "linhas": 29,
+  "colunas": 5,
+  "qualidade_dados": {
+    "ano_inicial": 1896,
+    "ano_final_historico": 2016
+  },
+  "observacoes": "Base histórica vai até 2016; o arquivo Paris 2024 usado neste projeto não contém atletas por sexo."
+}

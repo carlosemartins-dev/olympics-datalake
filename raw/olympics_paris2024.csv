@@ -1,0 +1,93 @@
+ano,temporada,rank,noc,pais,ouro,prata,bronze,total,oficial_ioc
+2024,Summer,1.0,USA,United States,40,44,42,126,True
+2024,Summer,2.0,CHN,China,40,27,24,91,True
+2024,Summer,3.0,JPN,Japan,20,12,13,45,True
+2024,Summer,4.0,AUS,Australia,18,19,16,53,True
+2024,Summer,5.0,FRA,France,16,26,22,64,True
+2024,Summer,6.0,NED,Netherlands,15,7,12,34,True
+2024,Summer,7.0,GBR,Great Britain,14,22,29,65,True
+2024,Summer,8.0,KOR,South Korea,13,9,10,32,True
+2024,Summer,9.0,ITA,Italy,12,13,15,40,True
+2024,Summer,10.0,GER,Germany,12,13,8,33,True
+2024,Summer,11.0,NZL,New Zealand,10,7,3,20,True
+2024,Summer,12.0,CAN,Canada,9,7,11,27,True
+2024,Summer,13.0,UZB,Uzbekistan,8,2,3,13,True
+2024,Summer,14.0,HUN,Hungary,6,7,6,19,True
+2024,Summer,15.0,ESP,Spain,5,4,9,18,True
+2024,Summer,16.0,SWE,Sweden,4,4,3,11,True
+2024,Summer,17.0,KEN,Kenya,4,2,5,11,True
+2024,Summer,18.0,NOR,Norway,4,1,3,8,True
+2024,Summer,19.0,IRL,Ireland,4,0,3,7,True
+2024,Summer,20.0,BRA,Brazil,3,7,10,20,True
+2024,Summer,21.0,IRI,Iran,3,6,3,12,True
+2024,Summer,22.0,UKR,Ukraine,3,5,4,12,True
+2024,Summer,23.0,ROU,Romania,3,4,2,9,True
+2024,Summer,24.0,GEO,Georgia,3,3,1,7,True
+2024,Summer,25.0,BEL,Belgium,3,1,6,10,True
+2024,Summer,26.0,BUL,Bulgaria,3,1,3,7,True
+2024,Summer,27.0,SRB,Serbia,3,1,1,5,True
+2024,Summer,28.0,CZE,Czech Republic,3,0,2,5,True
+2024,Summer,29.0,DEN,Denmark,2,2,5,9,True
+2024,Summer,30.0,AZE,Azerbaijan,2,2,3,7,True
+2024,Summer,30.0,CRO,Croatia,2,2,3,7,True
+2024,Summer,32.0,CUB,Cuba,2,1,6,9,True
+2024,Summer,33.0,BRN,Bahrain,2,1,1,4,True
+2024,Summer,34.0,SLO,Slovenia,2,1,0,3,True
+2024,Summer,35.0,TPE,Chinese Taipei,2,0,5,7,True
+2024,Summer,36.0,AUT,Austria,2,0,3,5,True
+2024,Summer,37.0,HKG,Hong Kong,2,0,2,4,True
+2024,Summer,37.0,PHI,Philippines,2,0,2,4,True
+2024,Summer,39.0,ALG,Algeria,2,0,1,3,True
+2024,Summer,39.0,INA,Indonesia,2,0,1,3,True
+2024,Summer,41.0,ISR,Israel,1,5,1,7,True
+2024,Summer,42.0,POL,Poland,1,4,5,10,True
+2024,Summer,43.0,KAZ,Kazakhstan,1,3,3,7,True
+2024,Summer,44.0,JAM,Jamaica,1,3,2,6,True
+2024,Summer,44.0,RSA,South Africa,1,3,2,6,True
+2024,Summer,44.0,THA,Thailand,1,3,2,6,True
+2024,Summer,,AIN,Individual Neutral Athletes,1,3,1,5,False
+2024,Summer,47.0,ETH,Ethiopia,1,3,0,4,True
+2024,Summer,48.0,SUI,Switzerland,1,2,5,8,True
+2024,Summer,49.0,ECU,Ecuador,1,2,2,5,True
+2024,Summer,50.0,POR,Portugal,1,2,1,4,True
+2024,Summer,51.0,GRE,Greece,1,1,6,8,True
+2024,Summer,52.0,ARG,Argentina,1,1,1,3,True
+2024,Summer,52.0,EGY,Egypt,1,1,1,3,True
+2024,Summer,52.0,TUN,Tunisia,1,1,1,3,True
+2024,Summer,55.0,BOT,Botswana,1,1,0,2,True
+2024,Summer,55.0,CHI,Chile,1,1,0,2,True
+2024,Summer,55.0,LCA,Saint Lucia,1,1,0,2,True
+2024,Summer,55.0,UGA,Uganda,1,1,0,2,True
+2024,Summer,59.0,DOM,Dominican Republic,1,0,2,3,True
+2024,Summer,60.0,GUA,Guatemala,1,0,1,2,True
+2024,Summer,60.0,MAR,Morocco,1,0,1,2,True
+2024,Summer,62.0,DMA,Dominica,1,0,0,1,True
+2024,Summer,62.0,PAK,Pakistan,1,0,0,1,True
+2024,Summer,64.0,TUR,Turkey,0,3,5,8,True
+2024,Summer,65.0,MEX,Mexico,0,3,2,5,True
+2024,Summer,66.0,ARM,Armenia,0,3,1,4,True
+2024,Summer,66.0,COL,Colombia,0,3,1,4,True
+2024,Summer,68.0,KGZ,Kyrgyzstan,0,2,4,6,True
+2024,Summer,68.0,PRK,North Korea,0,2,4,6,True
+2024,Summer,70.0,LTU,Lithuania,0,2,2,4,True
+2024,Summer,71.0,IND,India,0,1,5,6,True
+2024,Summer,72.0,MDA,Moldova,0,1,3,4,True
+2024,Summer,73.0,KOS,Kosovo,0,1,1,2,True
+2024,Summer,74.0,CYP,Cyprus,0,1,0,1,True
+2024,Summer,74.0,FIJ,Fiji,0,1,0,1,True
+2024,Summer,74.0,JOR,Jordan,0,1,0,1,True
+2024,Summer,74.0,MGL,Mongolia,0,1,0,1,True
+2024,Summer,74.0,PAN,Panama,0,1,0,1,True
+2024,Summer,79.0,TJK,Tajikistan,0,0,3,3,True
+2024,Summer,80.0,ALB,Albania,0,0,2,2,True
+2024,Summer,80.0,GRN,Grenada,0,0,2,2,True
+2024,Summer,80.0,MAS,Malaysia,0,0,2,2,True
+2024,Summer,80.0,PUR,Puerto Rico,0,0,2,2,True
+2024,Summer,84.0,CPV,Cape Verde,0,0,1,1,True
+2024,Summer,84.0,CIV,Ivory Coast,0,0,1,1,True
+2024,Summer,84.0,PER,Peru,0,0,1,1,True
+2024,Summer,84.0,QAT,Qatar,0,0,1,1,True
+2024,Summer,84.0,EOR,Refugee Olympic Team,0,0,1,1,True
+2024,Summer,84.0,SIN,Singapore,0,0,1,1,True
+2024,Summer,84.0,SVK,Slovakia,0,0,1,1,True
+2024,Summer,84.0,ZAM,Zambia,0,0,1,1,True

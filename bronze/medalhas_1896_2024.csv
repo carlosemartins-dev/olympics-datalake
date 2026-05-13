@@ -1,0 +1,1368 @@
+ano,temporada,noc,pais,ouro,prata,bronze,total,fonte,tipo_registro
+1896,Summer,USA,USA,11,6,2,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,GRE,Greece,10,17,17,44,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,GER,Germany,7,5,2,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,FRA,France,5,4,2,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,GBR,UK,3,3,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,HUN,Hungary,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,AUT,Austria,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,AUS,Australia,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,DEN,Denmark,1,2,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1896,Summer,SUI,Switzerland,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,FRA,France,28,40,34,102,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,USA,USA,21,16,17,54,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,GBR,UK,19,11,12,42,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,BEL,Belgium,6,7,5,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,SUI,Switzerland,6,2,1,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,GER,Germany,4,3,1,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,ITA,Italy,3,2,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,AUS,Australia,3,0,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,DEN,Denmark,2,3,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,NED,Netherlands,1,2,4,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,HUN,Hungary,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,CUB,Cuba,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,CAN,Canada,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,SWE,Sweden,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,ESP,Spain,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,HAI,Haiti,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,LUX,Luxembourg,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,NZL,New Zealand,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,AUT,Austria,0,3,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,NOR,Norway,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,IND,India,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,BOH,Czech Republic,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,COL,Colombia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1900,Summer,MEX,Mexico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,USA,USA,76,79,75,230,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,GER,Germany,4,5,7,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,CAN,Canada,4,1,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,CUB,Cuba,4,0,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,AUT,Austria,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,HUN,Hungary,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,NOR,Norway,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,GBR,UK,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,SUI,Switzerland,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,GRE,Greece,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,AUS,Australia,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1904,Summer,FRA,France,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,FRA,France,15,10,16,41,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,USA,USA,12,5,6,23,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,GRE,Greece,8,14,13,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,GBR,UK,8,12,5,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,ITA,Italy,7,6,3,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,GER,Germany,4,6,4,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,SUI,Switzerland,4,3,1,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,AUT,Austria,3,3,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,DEN,Denmark,3,2,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,SWE,Sweden,2,5,7,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,HUN,Hungary,2,5,3,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,BEL,Belgium,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,FIN,Finland,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,CAN,Canada,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,NOR,Norway,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,NED,Netherlands,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,AUS,Australia,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1906,Summer,BOH,Czech Republic,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,GBR,UK,56,50,37,143,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,USA,USA,22,12,12,46,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,SWE,Sweden,8,6,11,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,FRA,France,5,5,9,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,GER,Germany,3,5,5,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,HUN,Hungary,3,4,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,CAN,Canada,3,3,10,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,NOR,Norway,2,3,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,ITA,Italy,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,BEL,Belgium,1,5,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,ANZ,Australia,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,RUS,Russia,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,FIN,Finland,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,RSA,South Africa,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,GRE,Greece,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,DEN,Denmark,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,BOH,Czech Republic,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,NED,Netherlands,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1908,Summer,AUT,Austria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,USA,USA,26,18,19,63,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,SWE,Sweden,24,24,17,65,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,GBR,UK,10,15,16,41,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,FIN,Finland,9,8,9,26,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,FRA,France,7,5,3,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,GER,Germany,6,13,7,26,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,ITA,Italy,5,1,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,RSA,South Africa,4,2,0,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,NOR,Norway,4,1,5,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,CAN,Canada,3,2,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,HUN,Hungary,3,2,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,ANZ,Australia,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,BEL,Belgium,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,DEN,Denmark,1,6,5,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,GRE,Greece,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,SUI,Switzerland,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,RUS,Russia,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,AUT,Austria,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1912,Summer,NED,Netherlands,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,USA,USA,41,27,27,95,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,SWE,Sweden,19,20,25,64,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,BEL,Belgium,16,12,14,42,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,FIN,Finland,15,10,9,34,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,GBR,UK,14,16,13,43,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,ITA,Italy,14,6,5,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,NOR,Norway,10,10,9,29,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,FRA,France,9,20,13,42,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,NED,Netherlands,4,2,5,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,DEN,Denmark,3,9,1,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,RSA,South Africa,3,4,3,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,CAN,Canada,3,3,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,SUI,Switzerland,2,2,7,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,EST,Estonia,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,BRA,Brazil,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,AUS,Australia,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,ESP,Spain,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,JPN,Japan,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,GRE,Greece,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,LUX,Luxembourg,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,TCH,Czech Republic,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1920,Summer,NZL,New Zealand,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,USA,USA,45,27,27,99,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,FRA,France,14,14,12,40,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,FIN,Finland,14,13,10,37,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,GBR,UK,9,14,12,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,ITA,Italy,8,3,5,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,SUI,Switzerland,7,8,10,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,NOR,Norway,5,2,3,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,SWE,Sweden,4,13,12,29,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,NED,Netherlands,4,1,6,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,BEL,Belgium,3,7,3,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,AUS,Australia,3,1,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,DEN,Denmark,2,6,3,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,HUN,Hungary,2,4,4,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,YUG,Serbia,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,TCH,Czech Republic,1,4,5,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,ARG,Argentina,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,EST,Estonia,1,1,4,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,RSA,South Africa,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,LUX,Luxembourg,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,GRE,Greece,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,URU,Uruguay,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,AUT,Austria,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,CAN,Canada,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,IRL,Ireland,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,POL,Poland,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,HAI,Haiti,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,JPN,Japan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,MON,Monaco,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,NZL,New Zealand,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,POR,Portugal,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1924,Summer,ROU,Romania,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,USA,USA,22,18,16,56,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,GER,Germany,11,9,19,39,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,NED,Netherlands,8,10,5,23,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,FIN,Finland,8,8,9,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,FRA,France,7,12,6,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,SWE,Sweden,7,6,12,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,ITA,Italy,7,6,7,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,SUI,Switzerland,7,6,4,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,HUN,Hungary,5,5,0,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,GBR,UK,4,11,7,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,CAN,Canada,4,4,7,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,ARG,Argentina,3,3,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,DEN,Denmark,3,2,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,AUT,Austria,3,0,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,TCH,Czech Republic,2,5,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,JPN,Japan,2,2,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,POL,Poland,2,1,4,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,EST,Estonia,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,EGY,Egypt,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,AUS,Australia,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,NOR,Norway,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,YUG,Serbia,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,RSA,South Africa,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,ESP,Spain,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,IRL,Ireland,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,LUX,Luxembourg,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,NZL,New Zealand,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,URU,Uruguay,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,BEL,Belgium,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,CHI,Chile,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,HAI,Haiti,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,PHI,Philippines,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1928,Summer,POR,Portugal,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,USA,USA,44,36,30,110,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,ITA,Italy,12,12,12,36,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,FRA,France,11,5,4,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,SWE,Sweden,10,5,9,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,JPN,Japan,7,7,4,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,HUN,Hungary,6,5,5,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,GER,Germany,5,12,7,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,FIN,Finland,5,8,12,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,GBR,UK,5,7,5,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,POL,Poland,3,2,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,AUS,Australia,3,1,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,ARG,Argentina,3,1,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,CAN,Canada,2,5,9,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,NED,Netherlands,2,5,1,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,RSA,South Africa,2,0,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,IRL,Ireland,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,TCH,Czech Republic,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,AUT,Austria,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,DEN,Denmark,0,5,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,MEX,Mexico,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,LAT,Latvia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,NZL,New Zealand,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,SUI,Switzerland,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,PHI,Philippines,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,BEL,Belgium,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,ESP,Spain,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1932,Summer,URU,Uruguay,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,GER,Germany,38,31,32,101,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,USA,USA,24,21,12,57,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,HUN,Hungary,10,1,5,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,ITA,Italy,9,13,5,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,FIN,Finland,8,6,6,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,FRA,France,7,6,6,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,SWE,Sweden,6,5,10,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,JPN,Japan,6,4,10,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,NED,Netherlands,6,4,7,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,AUT,Austria,5,7,5,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,SUI,Switzerland,4,9,5,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,GBR,UK,4,7,3,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,TCH,Czech Republic,3,5,1,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,ARG,Argentina,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,EST,Estonia,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,EGY,Egypt,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,CAN,Canada,1,3,5,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,NOR,Norway,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,TUR,Turkey,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,NZL,New Zealand,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,POL,Poland,0,4,5,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,DEN,Denmark,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,LAT,Latvia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,ROU,Romania,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,RSA,South Africa,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,YUG,Serbia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,BEL,Belgium,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,MEX,Mexico,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,AUS,Australia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,PHI,Philippines,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1936,Summer,POR,Portugal,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,USA,USA,38,27,19,84,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,SWE,Sweden,17,11,18,46,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,FRA,France,11,6,15,32,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,HUN,Hungary,10,5,12,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,ITA,Italy,9,12,10,31,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,FIN,Finland,8,8,6,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,TUR,Turkey,6,4,2,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,TCH,Czech Republic,6,2,3,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,SUI,Switzerland,5,12,5,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,DEN,Denmark,5,8,9,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,NED,Netherlands,5,2,9,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,GBR,UK,4,16,7,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,ARG,Argentina,3,3,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,AUS,Australia,2,6,5,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,AUT,Austria,2,2,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,BEL,Belgium,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,RSA,South Africa,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,EGY,Egypt,2,2,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,MEX,Mexico,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,NOR,Norway,1,3,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,JAM,Jamaica,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,POL,Poland,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,PER,Peru,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,CAN,Canada,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,YUG,Serbia,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,POR,Portugal,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,URU,Uruguay,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,CUB,Cuba,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,ESP,Spain,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,SRI,Sri Lanka,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,TTO,Trinidad,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,KOR,South Korea,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,PAN,Panama,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,BRA,Brazil,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,IRI,Iran,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,IRL,Ireland,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1948,Summer,PUR,Puerto Rico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,USA,USA,40,19,17,76,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,URS,Russia,22,29,19,70,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,HUN,Hungary,16,10,16,42,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,SWE,Sweden,12,13,10,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,ITA,Italy,8,9,4,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,TCH,Czech Republic,7,3,3,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,FRA,France,6,6,6,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,FIN,Finland,6,3,13,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,AUS,Australia,6,2,3,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,NOR,Norway,3,2,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,SUI,Switzerland,2,6,6,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,RSA,South Africa,2,4,4,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,JAM,Jamaica,2,3,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,BEL,Belgium,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,DEN,Denmark,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,TUR,Turkey,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,JPN,Japan,1,6,1,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,GBR,UK,1,2,8,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,ARG,Argentina,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,POL,Poland,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,CAN,Canada,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,YUG,Serbia,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,ROU,Romania,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,BRA,Brazil,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,NZL,New Zealand,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,IND,India,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,LUX,Luxembourg,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,GER,Germany,0,7,17,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,NED,Netherlands,0,5,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,IRI,Iran,0,3,4,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,CHI,Chile,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,AUT,Austria,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,LIB,Lebanon,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,ESP,Spain,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,IRL,Ireland,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,MEX,Mexico,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,KOR,South Korea,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,TTO,Trinidad,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,URU,Uruguay,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,BUL,Bulgaria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,EGY,Egypt,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,POR,Portugal,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1952,Summer,VEN,Venezuela,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,URS,Russia,37,29,32,98,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,USA,USA,32,25,17,74,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,AUS,Australia,13,8,14,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,HUN,Hungary,9,10,7,26,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,ITA,Italy,8,8,9,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,SWE,Sweden,8,5,6,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,GER,Germany,6,13,7,26,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,GBR,UK,6,7,11,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,ROU,Romania,5,3,5,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,JPN,Japan,4,10,3,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,FRA,France,4,4,6,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,TUR,Turkey,3,2,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,FIN,Finland,3,1,11,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,IRI,Iran,2,2,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,CAN,Canada,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,NZL,New Zealand,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,POL,Poland,1,4,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,TCH,Czech Republic,1,4,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,BUL,Bulgaria,1,3,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,DEN,Denmark,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,IRL,Ireland,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,NOR,Norway,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,MEX,Mexico,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,BRA,Brazil,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,YUG,Serbia,0,3,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,CHI,Chile,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,BEL,Belgium,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,ARG,Argentina,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,KOR,South Korea,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,ISL,Iceland,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,PAK,Pakistan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,RSA,South Africa,0,0,4,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,AUT,Austria,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,BAH,Bahamas,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,GRE,Greece,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,SUI,Switzerland,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1956,Summer,URU,Uruguay,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,URS,Russia,43,29,31,103,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,USA,USA,34,21,16,71,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,ITA,Italy,13,10,13,36,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,GER,Germany,12,19,11,42,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,AUS,Australia,8,8,6,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,TUR,Turkey,7,2,0,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,HUN,Hungary,6,8,7,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,JPN,Japan,4,7,7,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,POL,Poland,4,6,11,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,TCH,Czech Republic,3,2,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,ROU,Romania,3,1,6,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,GBR,UK,2,6,12,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,DEN,Denmark,2,3,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,NZL,New Zealand,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,BUL,Bulgaria,1,3,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,SWE,Sweden,1,2,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,FIN,Finland,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,AUT,Austria,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,YUG,Serbia,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,PAK,Pakistan,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,ETH,Ethiopia,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,GRE,Greece,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,NOR,Norway,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,SUI,Switzerland,0,3,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,FRA,France,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,BEL,Belgium,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,IRI,Iran,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,NED,Netherlands,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,RSA,South Africa,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,ARG,Argentina,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,UAR,Syria,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,CAN,Canada,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,GHA,Ghana,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,IND,India,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,MAR,Morocco,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,POR,Portugal,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,SGP,,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,TPE,Taiwan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,BRA,Brazil,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,WIF,Trinidad,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,ESP,Spain,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,IRQ,Iraq,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,MEX,Mexico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1960,Summer,VEN,Venezuela,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,USA,USA,36,26,28,90,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,URS,Russia,30,30,33,93,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,JPN,Japan,16,5,8,29,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,GER,Germany,10,22,18,50,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,ITA,Italy,10,10,7,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,HUN,Hungary,10,7,5,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,POL,Poland,7,6,10,23,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,AUS,Australia,6,2,10,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,TCH,Czech Republic,5,6,3,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,GBR,UK,4,12,2,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,BUL,Bulgaria,3,5,2,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,FIN,Finland,3,0,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,NZL,New Zealand,3,0,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,ROU,Romania,2,4,6,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,NED,Netherlands,2,4,4,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,TUR,Turkey,2,3,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,SWE,Sweden,2,2,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,DEN,Denmark,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,YUG,Serbia,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,BEL,Belgium,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,FRA,France,1,8,6,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,CAN,Canada,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,SUI,Switzerland,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,BAH,Bahamas,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,ETH,Ethiopia,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,KOR,South Korea,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,TTO,Trinidad,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,TUN,Tunisia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,ARG,Argentina,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,CUB,Cuba,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,PAK,Pakistan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,PHI,Philippines,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,IRI,Iran,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,BRA,Brazil,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,GHA,Ghana,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,IRL,Ireland,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,KEN,Kenya,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,MEX,Mexico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,NGR,Nigeria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1964,Summer,URU,Uruguay,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,USA,USA,45,28,34,107,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,URS,Russia,29,32,30,91,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,JPN,Japan,11,7,7,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,HUN,Hungary,10,10,12,32,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,GDR,Germany,9,9,7,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,FRA,France,7,3,5,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,TCH,Czech Republic,7,2,4,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,FRG,Germany,5,11,10,26,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,AUS,Australia,5,7,5,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,GBR,UK,5,5,3,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,POL,Poland,5,2,11,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,ROU,Romania,4,6,5,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,ITA,Italy,3,4,9,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,KEN,Kenya,3,4,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,MEX,Mexico,3,3,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,YUG,Serbia,3,3,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,NED,Netherlands,3,3,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,BUL,Bulgaria,2,4,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,IRI,Iran,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,SWE,Sweden,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,TUR,Turkey,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,DEN,Denmark,1,4,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,CAN,Canada,1,3,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,FIN,Finland,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,ETH,Ethiopia,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,NOR,Norway,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,NZL,New Zealand,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,TUN,Tunisia,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,PAK,Pakistan,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,VEN,Venezuela,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,CUB,Cuba,0,4,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,AUT,Austria,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,SUI,Switzerland,0,1,4,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,MGL,Mongolia,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,BRA,Brazil,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,BEL,Belgium,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,KOR,South Korea,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,UGA,Uganda,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,CMR,Cameroon,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,JAM,Jamaica,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,ARG,Argentina,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,GRE,Greece,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,IND,India,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1968,Summer,TPE,Taiwan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,URS,Russia,50,27,22,99,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,USA,USA,33,31,30,94,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,GDR,Germany,20,23,23,66,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,FRG,Germany,13,11,16,40,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,JPN,Japan,13,8,8,29,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,AUS,Australia,8,7,2,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,POL,Poland,7,5,9,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,HUN,Hungary,6,13,16,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,BUL,Bulgaria,6,10,5,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,ITA,Italy,5,3,10,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,SWE,Sweden,4,6,6,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,GBR,UK,4,5,9,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,ROU,Romania,3,6,7,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,CUB,Cuba,3,1,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,FIN,Finland,3,1,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,NED,Netherlands,3,1,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,FRA,France,2,4,7,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,TCH,Czech Republic,2,4,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,KEN,Kenya,2,3,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,YUG,Serbia,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,NOR,Norway,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,PRK,North Korea,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,NZL,New Zealand,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,UGA,Uganda,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,DEN,Denmark,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,SUI,Switzerland,0,3,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,CAN,Canada,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,IRI,Iran,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,BEL,Belgium,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,GRE,Greece,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,AUT,Austria,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,COL,Colombia,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,ARG,Argentina,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,KOR,South Korea,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,LIB,Lebanon,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,MEX,Mexico,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,MGL,Mongolia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,PAK,Pakistan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,TUN,Tunisia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,TUR,Turkey,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,BRA,Brazil,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,ETH,Ethiopia,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,ESP,Spain,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,GHA,Ghana,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,IND,India,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,JAM,Jamaica,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,NGR,Nigeria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1972,Summer,NIG,Niger,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,URS,Russia,49,41,35,125,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,GDR,Germany,40,25,25,90,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,USA,USA,34,35,25,94,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,FRG,Germany,10,12,17,39,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,JPN,Japan,9,6,10,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,POL,Poland,7,6,13,26,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,BUL,Bulgaria,6,9,7,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,CUB,Cuba,6,4,3,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,ROU,Romania,4,9,14,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,HUN,Hungary,4,5,13,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,FIN,Finland,4,2,0,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,SWE,Sweden,4,1,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,GBR,UK,3,5,5,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,ITA,Italy,2,7,4,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,FRA,France,2,3,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,YUG,Serbia,2,3,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,TCH,Czech Republic,2,2,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,NZL,New Zealand,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,KOR,South Korea,1,1,4,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,SUI,Switzerland,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,JAM,Jamaica,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,NOR,Norway,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,PRK,North Korea,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,DEN,Denmark,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,MEX,Mexico,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,TTO,Trinidad,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,CAN,Canada,0,5,6,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,BEL,Belgium,0,3,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,NED,Netherlands,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,ESP,Spain,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,POR,Portugal,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,AUS,Australia,0,1,4,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,IRI,Iran,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,MGL,Mongolia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,VEN,Venezuela,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,BRA,Brazil,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,AUT,Austria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,BER,Bermuda,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,PAK,Pakistan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,PUR,Puerto Rico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1976,Summer,THA,Thailand,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,URS,Russia,80,69,46,195,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,GDR,Germany,47,37,42,126,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,BUL,Bulgaria,8,16,17,41,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,CUB,Cuba,8,7,5,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,ITA,Italy,8,3,4,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,HUN,Hungary,7,10,15,32,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,ROU,Romania,6,6,13,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,FRA,France,6,5,3,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,GBR,UK,5,7,9,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,POL,Poland,3,14,15,32,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,SWE,Sweden,3,3,6,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,FIN,Finland,3,1,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,TCH,Czech Republic,2,3,9,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,YUG,Serbia,2,3,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,AUS,Australia,2,2,5,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,DEN,Denmark,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,BRA,Brazil,2,0,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,ETH,Ethiopia,2,0,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,SUI,Switzerland,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,ESP,Spain,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,AUT,Austria,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,GRE,Greece,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,BEL,Belgium,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,IND,India,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,ZIM,Zimbabwe,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,PRK,North Korea,0,3,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,MGL,Mongolia,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,TAN,Tanzania,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,MEX,Mexico,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,NED,Netherlands,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,IRL,Ireland,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,UGA,Uganda,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,VEN,Venezuela,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,JAM,Jamaica,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,GUY,Guyana,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1980,Summer,LIB,Lebanon,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,USA,USA,82,61,30,173,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,ROU,Romania,19,16,17,52,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,FRG,Germany,17,19,23,59,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,CHN,China,15,8,9,32,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,ITA,Italy,14,6,12,32,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,CAN,Canada,10,18,16,44,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,JPN,Japan,10,7,14,31,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,NZL,New Zealand,8,1,2,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,YUG,Serbia,7,4,7,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,KOR,South Korea,6,6,7,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,GBR,UK,5,11,21,37,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,FRA,France,5,7,16,28,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,NED,Netherlands,5,2,6,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,AUS,Australia,4,8,12,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,FIN,Finland,4,2,6,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,SWE,Sweden,2,11,6,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,MEX,Mexico,2,3,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,MAR,Morocco,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,BRA,Brazil,1,5,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,ESP,Spain,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,BEL,Belgium,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,AUT,Austria,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,KEN,Kenya,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,POR,Portugal,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,PAK,Pakistan,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,SUI,Switzerland,0,4,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,DEN,Denmark,0,3,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,JAM,Jamaica,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,NOR,Norway,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,GRE,Greece,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,NGR,Nigeria,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,PUR,Puerto Rico,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,CIV,Ivory Coast,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,COL,Colombia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,EGY,Egypt,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,IRL,Ireland,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,PER,Peru,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,SYR,Syria,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,THA,Thailand,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,TUR,Turkey,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,VEN,Venezuela,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,ALG,Algeria,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,CMR,Cameroon,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,DOM,Dominican Republic,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,ISL,Iceland,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,TPE,Taiwan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1984,Summer,ZAM,Zambia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,URS,Russia,54,31,46,131,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,GDR,Germany,37,35,30,102,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,USA,USA,36,31,27,94,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,KOR,South Korea,12,10,11,33,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,FRG,Germany,11,14,15,40,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,HUN,Hungary,11,6,6,23,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,BUL,Bulgaria,10,12,13,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,ROU,Romania,7,11,6,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,FRA,France,6,4,6,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,ITA,Italy,6,4,4,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,CHN,China,5,11,12,28,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,GBR,UK,5,10,9,24,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,KEN,Kenya,5,2,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,JPN,Japan,4,3,7,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,AUS,Australia,3,6,5,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,YUG,Serbia,3,4,5,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,TCH,Czech Republic,3,3,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,NZL,New Zealand,3,2,8,13,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,CAN,Canada,3,2,5,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,POL,Poland,2,5,9,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,NOR,Norway,2,3,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,NED,Netherlands,2,2,5,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,DEN,Denmark,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,BRA,Brazil,1,2,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,ESP,Spain,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,FIN,Finland,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,TUR,Turkey,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,MAR,Morocco,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,AUT,Austria,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,POR,Portugal,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,SUR,Suriname,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,SWE,Sweden,0,4,7,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,SUI,Switzerland,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,JAM,Jamaica,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,ARG,Argentina,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,AHO,Curacao,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,CHI,Chile,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,CRC,Costa Rica,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,INA,Indonesia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,IRI,Iran,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,ISV,"Virgin Islands, US",0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,PER,Peru,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,SEN,Senegal,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,BEL,Belgium,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,MEX,Mexico,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,COL,Colombia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,DJI,Djibouti,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,GRE,Greece,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,MGL,Mongolia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,PAK,Pakistan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,PHI,Philippines,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1988,Summer,THA,Thailand,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,EUN,Russia,45,38,29,112,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,USA,USA,37,34,37,108,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,GER,Germany,33,21,28,82,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,CHN,China,16,22,15,53,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,CUB,Cuba,14,6,11,31,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ESP,Spain,13,7,2,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,KOR,South Korea,12,5,11,28,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,HUN,Hungary,11,12,7,30,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,FRA,France,8,5,16,29,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,AUS,Australia,7,9,11,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,CAN,Canada,7,4,7,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ITA,Italy,6,5,8,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,GBR,UK,5,3,12,20,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ROU,Romania,4,6,8,18,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,TCH,Czech Republic,4,2,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,PRK,North Korea,4,0,5,9,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,JPN,Japan,3,8,11,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,BUL,Bulgaria,3,7,6,16,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,POL,Poland,3,6,10,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,NED,Netherlands,2,6,7,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,KEN,Kenya,2,4,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,NOR,Norway,2,4,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,TUR,Turkey,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,INA,Indonesia,2,2,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,BRA,Brazil,2,1,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,GRE,Greece,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,SWE,Sweden,1,7,4,12,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,NZL,New Zealand,1,4,5,10,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,FIN,Finland,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,DEN,Denmark,1,1,4,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,MAR,Morocco,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,IRL,Ireland,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ETH,Ethiopia,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ALG,Algeria,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,EST,Estonia,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,LTU,Lithuania,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,SUI,Switzerland,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,JAM,Jamaica,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,NGR,Nigeria,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,LAT,Latvia,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,AUT,Austria,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,NAM,Namibia,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,RSA,South Africa,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,BEL,Belgium,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,CRO,Croatia,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,IOA,Individual Olympic Athletes,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,IRI,Iran,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ISR,Israel,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,MEX,Mexico,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,PER,Peru,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,TPE,Taiwan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,MGL,Mongolia,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,SLO,Slovenia,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,ARG,Argentina,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,BAH,Bahamas,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,COL,Colombia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,GHA,Ghana,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,MAS,Malaysia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,PAK,Pakistan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,PHI,Philippines,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,PUR,Puerto Rico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,QAT,Qatar,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,SUR,Suriname,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1992,Summer,THA,Thailand,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,USA,USA,44,32,25,101,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,RUS,Russia,26,21,16,63,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,GER,Germany,20,18,27,65,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,CHN,China,16,22,12,50,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,FRA,France,15,7,15,37,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ITA,Italy,13,10,12,35,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,AUS,Australia,9,9,23,41,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,CUB,Cuba,9,8,8,25,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,UKR,Ukraine,9,2,12,23,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,KOR,South Korea,7,15,5,27,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,POL,Poland,7,5,5,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,HUN,Hungary,7,4,10,21,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ESP,Spain,5,6,6,17,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ROU,Romania,4,7,8,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,NED,Netherlands,4,5,10,19,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,GRE,Greece,4,4,0,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,CZE,Czech Republic,4,3,4,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,SUI,Switzerland,4,3,0,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,DEN,Denmark,4,1,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,TUR,Turkey,4,1,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,CAN,Canada,3,11,8,22,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,BUL,Bulgaria,3,7,5,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,JPN,Japan,3,6,5,14,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,KAZ,Kazakhstan,3,4,4,11,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,BRA,Brazil,3,3,9,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,NZL,New Zealand,3,2,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,RSA,South Africa,3,1,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,IRL,Ireland,3,0,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,SWE,Sweden,2,4,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,NOR,Norway,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,BEL,Belgium,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,NGR,Nigeria,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,PRK,North Korea,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ALG,Algeria,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ETH,Ethiopia,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,GBR,UK,1,8,6,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,BLR,Belarus,1,6,8,15,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,KEN,Kenya,1,4,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,JAM,Jamaica,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,FIN,Finland,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,INA,Indonesia,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,SCG,Serbia,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,IRI,Iran,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,SVK,Slovakia,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ARM,Armenia,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,CRO,Croatia,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,POR,Portugal,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,THA,Thailand,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,BDI,Burundi,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,CRC,Costa Rica,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ECU,Ecuador,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,HKG,China,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,SYR,Syria,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ARG,Argentina,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,NAM,Namibia,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,SLO,Slovenia,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,AUT,Austria,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,MAS,Malaysia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,MDA,Moldova,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,UZB,Uzbekistan,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,AZE,Azerbaijan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,BAH,Bahamas,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,LAT,Latvia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,PHI,Philippines,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,TGA,Tonga,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,TPE,Taiwan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ZAM,Zambia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,GEO,Georgia,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,MAR,Morocco,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,TTO,Trinidad,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,IND,India,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,ISR,Israel,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,LTU,Lithuania,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,MEX,Mexico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,MGL,Mongolia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,MOZ,Mozambique,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,PUR,Puerto Rico,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,TUN,Tunisia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+1996,Summer,UGA,Uganda,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,USA,USA,36,24,31,91,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,RUS,Russia,32,28,29,89,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CHN,China,28,16,14,58,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,AUS,Australia,16,25,17,58,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,GER,Germany,13,17,26,56,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,FRA,France,13,14,11,38,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ITA,Italy,13,8,13,34,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,NED,Netherlands,12,9,4,25,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CUB,Cuba,11,11,7,29,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,GBR,UK,11,10,7,28,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ROU,Romania,11,6,9,26,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,KOR,South Korea,8,10,10,28,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,HUN,Hungary,8,6,3,17,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,POL,Poland,6,5,3,14,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,JPN,Japan,5,8,5,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,BUL,Bulgaria,5,6,2,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,GRE,Greece,4,6,3,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,SWE,Sweden,4,5,3,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,NOR,Norway,4,3,3,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ETH,Ethiopia,4,1,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,UKR,Ukraine,3,10,10,23,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,KAZ,Kazakhstan,3,4,0,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,BLR,Belarus,3,3,11,17,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CAN,Canada,3,3,8,14,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ESP,Spain,3,3,5,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,TUR,Turkey,3,0,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,IRI,Iran,3,0,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CZE,Czech Republic,2,3,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,KEN,Kenya,2,3,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,DEN,Denmark,2,3,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,FIN,Finland,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,AUT,Austria,2,1,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,LTU,Lithuania,2,0,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,AZE,Azerbaijan,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,BAH,Bahamas,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,SLO,Slovenia,2,0,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,SUI,Switzerland,1,6,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,INA,Indonesia,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,SVK,Slovakia,1,3,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,MEX,Mexico,1,2,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,NGR,Nigeria,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ALG,Algeria,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,UZB,Uzbekistan,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,LAT,Latvia,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,SCG,Serbia,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,NZL,New Zealand,1,0,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,EST,Estonia,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,THA,Thailand,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CRO,Croatia,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CMR,Cameroon,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,COL,Colombia,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,MOZ,Mozambique,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,BRA,Brazil,0,6,6,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,JAM,Jamaica,0,6,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,BEL,Belgium,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,RSA,South Africa,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ARG,Argentina,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,MAR,Morocco,0,1,4,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,TPE,Taiwan,0,1,4,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,PRK,North Korea,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,KSA,Saudi Arabia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,MDA,Moldova,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,TTO,Trinidad,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,IRL,Ireland,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,SRI,Sri Lanka,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,URU,Uruguay,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,VIE,Vietnam,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,GEO,Georgia,0,0,6,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CRC,Costa Rica,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,POR,Portugal,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ARM,Armenia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,BAR,Barbados,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,CHI,Chile,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,IND,India,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ISL,Iceland,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,ISR,Israel,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,KGZ,Kyrgyzstan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,KUW,Kuwait,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,MKD,Macedonia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2000,Summer,QAT,Qatar,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,USA,USA,36,39,26,101,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CHN,China,32,17,14,63,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,RUS,Russia,28,26,36,90,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,AUS,Australia,17,16,17,50,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,JPN,Japan,16,9,12,37,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,GER,Germany,13,16,20,49,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,FRA,France,11,9,13,33,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ITA,Italy,10,11,11,32,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,KOR,South Korea,9,12,9,30,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,GBR,UK,9,9,12,30,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CUB,Cuba,9,7,11,27,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,HUN,Hungary,8,6,3,17,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,UKR,Ukraine,8,5,9,22,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ROU,Romania,8,5,6,19,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,GRE,Greece,6,6,4,16,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,BRA,Brazil,5,2,3,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,NOR,Norway,5,0,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,NED,Netherlands,4,9,9,22,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,SWE,Sweden,4,2,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ESP,Spain,3,11,6,20,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CAN,Canada,3,6,3,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,TUR,Turkey,3,3,5,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,POL,Poland,3,2,5,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,NZL,New Zealand,3,2,0,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,THA,Thailand,3,1,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,BLR,Belarus,2,5,6,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,AUT,Austria,2,4,1,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ETH,Ethiopia,2,3,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,IRI,Iran,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,SVK,Slovakia,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,TPE,Taiwan,2,2,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,GEO,Georgia,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,BUL,Bulgaria,2,1,9,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,DEN,Denmark,2,1,5,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,JAM,Jamaica,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,UZB,Uzbekistan,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,MAR,Morocco,2,1,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ARG,Argentina,2,0,4,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CHI,Chile,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,KAZ,Kazakhstan,1,4,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,KEN,Kenya,1,4,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CZE,Czech Republic,1,3,5,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,RSA,South Africa,1,3,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CRO,Croatia,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,LTU,Lithuania,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,EGY,Egypt,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,SUI,Switzerland,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,INA,Indonesia,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ZIM,Zimbabwe,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,AZE,Azerbaijan,1,0,4,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,BEL,Belgium,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,BAH,Bahamas,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ISR,Israel,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,CMR,Cameroon,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,DOM,Dominican Republic,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,UAE,United Arab Emirates,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,PRK,North Korea,0,4,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,LAT,Latvia,0,4,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,MEX,Mexico,0,3,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,POR,Portugal,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,FIN,Finland,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,SCG,Serbia,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,SLO,Slovenia,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,EST,Estonia,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,HKG,China,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,IND,India,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,PAR,Paraguay,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,COL,Colombia,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,NGR,Nigeria,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,VEN,Venezuela,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,ERI,Eritrea,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,MGL,Mongolia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,SYR,Syria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2004,Summer,TTO,Trinidad,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CHN,China,51,21,28,100,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,USA,USA,36,39,35,110,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,RUS,Russia,23,21,28,72,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,GBR,UK,19,13,16,48,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,GER,Germany,16,10,15,41,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,AUS,Australia,14,15,17,46,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,KOR,South Korea,13,10,8,31,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,JPN,Japan,9,7,9,25,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ITA,Italy,8,9,10,27,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,FRA,France,7,16,18,41,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,UKR,Ukraine,7,5,15,27,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,NED,Netherlands,7,5,4,16,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,KEN,Kenya,6,4,5,15,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ESP,Spain,5,10,3,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,JAM,Jamaica,5,2,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,BLR,Belarus,4,5,9,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ROU,Romania,4,1,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ETH,Ethiopia,4,1,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CAN,Canada,3,9,7,19,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,POL,Poland,3,6,1,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,HUN,Hungary,3,5,2,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,NOR,Norway,3,5,1,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,BRA,Brazil,3,4,9,16,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CZE,Czech Republic,3,3,0,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,NZL,New Zealand,3,2,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SVK,Slovakia,3,2,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,GEO,Georgia,3,0,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CUB,Cuba,2,11,11,24,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,KAZ,Kazakhstan,2,4,7,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,DEN,Denmark,2,2,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,MGL,Mongolia,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,THA,Thailand,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SUI,Switzerland,2,1,4,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,PRK,North Korea,2,1,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ARG,Argentina,2,0,4,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,MEX,Mexico,2,0,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,TUR,Turkey,1,3,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ZIM,Zimbabwe,1,3,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,AZE,Azerbaijan,1,2,4,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,UZB,Uzbekistan,1,2,3,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SLO,Slovenia,1,2,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,BUL,Bulgaria,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,INA,Indonesia,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,FIN,Finland,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,LAT,Latvia,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,BEL,Belgium,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,DOM,Dominican Republic,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,EST,Estonia,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,POR,Portugal,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,TTO,Trinidad,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,IND,India,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,IRI,Iran,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CMR,Cameroon,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,PAN,Panama,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,TUN,Tunisia,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SWE,Sweden,0,4,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CRO,Croatia,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,LTU,Lithuania,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,GRE,Greece,0,2,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,NGR,Nigeria,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,AUT,Austria,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,IRL,Ireland,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SRB,Serbia,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ALG,Algeria,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,BAH,Bahamas,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,COL,Colombia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,KGZ,Kyrgyzstan,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,MAR,Morocco,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,TJK,Tajikistan,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,CHI,Chile,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ECU,Ecuador,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ISL,Iceland,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,MAS,Malaysia,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,RSA,South Africa,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SGP,,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,SUD,Sudan,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,VIE,Vietnam,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ARM,Armenia,0,0,6,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,TPE,Taiwan,0,0,4,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,AFG,Afghanistan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,EGY,Egypt,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,ISR,Israel,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,MDA,Moldova,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,MRI,Mauritius,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,TOG,Togo,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2008,Summer,VEN,Venezuela,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,USA,USA,46,28,29,103,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,CHN,China,38,27,23,88,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GBR,UK,29,17,19,65,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,RUS,Russia,24,26,32,82,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,KOR,South Korea,13,8,7,28,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GER,Germany,11,19,14,44,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,FRA,France,11,11,13,35,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ITA,Italy,8,9,11,28,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,HUN,Hungary,8,4,6,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,AUS,Australia,7,16,12,35,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,JPN,Japan,7,14,17,38,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,KAZ,Kazakhstan,7,1,5,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,NED,Netherlands,6,6,8,20,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,UKR,Ukraine,6,5,9,20,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,NZL,New Zealand,6,2,5,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,CUB,Cuba,5,3,6,14,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,IRI,Iran,4,5,3,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,JAM,Jamaica,4,4,4,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,CZE,Czech Republic,4,3,3,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,PRK,North Korea,4,0,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ESP,Spain,3,10,4,17,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BRA,Brazil,3,5,9,17,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,RSA,South Africa,3,2,1,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ETH,Ethiopia,3,1,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,CRO,Croatia,3,1,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BLR,Belarus,2,5,5,12,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ROU,Romania,2,5,2,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,KEN,Kenya,2,4,5,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,DEN,Denmark,2,4,3,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,AZE,Azerbaijan,2,2,6,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,POL,Poland,2,2,6,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,TUR,Turkey,2,2,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,SUI,Switzerland,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,LTU,Lithuania,2,1,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,NOR,Norway,2,1,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,CAN,Canada,1,5,12,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,SWE,Sweden,1,4,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,COL,Colombia,1,3,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GEO,Georgia,1,3,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,MEX,Mexico,1,3,3,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,IRL,Ireland,1,1,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ARG,Argentina,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,SLO,Slovenia,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,SRB,Serbia,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,TTO,Trinidad,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,TUN,Tunisia,1,1,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,DOM,Dominican Republic,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,UZB,Uzbekistan,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,LAT,Latvia,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ALG,Algeria,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BAH,Bahamas,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GRN,Grenada,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,UGA,Uganda,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,VEN,Venezuela,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,IND,India,0,2,4,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,MGL,Mongolia,0,2,3,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,THA,Thailand,0,2,1,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,EGY,Egypt,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,SVK,Slovakia,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,ARM,Armenia,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BEL,Belgium,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,FIN,Finland,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BUL,Bulgaria,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,EST,Estonia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,INA,Indonesia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,MAS,Malaysia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,PUR,Puerto Rico,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,TPE,Taiwan,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BOT,Botswana,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,CYP,Cyprus,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GAB,Gabon,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GUA,Guatemala,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,MNE,Montenegro,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,POR,Portugal,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,GRE,Greece,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,MDA,Moldova,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,QAT,Qatar,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,SGP,,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,AFG,Afghanistan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,BRN,Bahrain,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,HKG,China,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,KSA,Saudi Arabia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,KUW,Kuwait,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,MAR,Morocco,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2012,Summer,TJK,Tajikistan,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,USA,USA,46,37,38,121,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,GBR,UK,27,23,17,67,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,CHN,China,26,18,26,70,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,RUS,Russia,19,17,20,56,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,GER,Germany,17,10,15,42,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,JPN,Japan,12,8,21,41,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,FRA,France,10,18,14,42,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,KOR,South Korea,9,3,9,21,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ITA,Italy,8,12,8,28,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,AUS,Australia,8,11,10,29,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,NED,Netherlands,8,7,4,19,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,HUN,Hungary,8,3,4,15,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BRA,Brazil,7,6,6,19,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ESP,Spain,7,4,6,17,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,KEN,Kenya,6,6,1,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,JAM,Jamaica,6,3,2,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,CRO,Croatia,5,3,2,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,CUB,Cuba,5,2,4,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,NZL,New Zealand,4,9,5,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,CAN,Canada,4,3,15,22,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,UZB,Uzbekistan,4,2,7,13,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,KAZ,Kazakhstan,3,5,10,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,COL,Colombia,3,2,3,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,SUI,Switzerland,3,2,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,IRI,Iran,3,1,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,GRE,Greece,3,1,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ARG,Argentina,3,1,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,DEN,Denmark,2,6,7,15,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,SWE,Sweden,2,6,3,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,RSA,South Africa,2,6,2,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,UKR,Ukraine,2,5,4,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,SRB,Serbia,2,4,2,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,POL,Poland,2,3,6,11,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,PRK,North Korea,2,3,2,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BEL,Belgium,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,THA,Thailand,2,2,2,6,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,SVK,Slovakia,2,2,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,GEO,Georgia,2,1,4,7,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,AZE,Azerbaijan,1,7,10,18,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BLR,Belarus,1,4,4,9,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,TUR,Turkey,1,3,4,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ARM,Armenia,1,3,0,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,CZE,Czech Republic,1,2,7,10,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ETH,Ethiopia,1,2,5,8,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,SLO,Slovenia,1,2,1,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,INA,Indonesia,1,2,0,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ROU,Romania,1,1,2,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BRN,Bahrain,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,VIE,Vietnam,1,1,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,TPE,Taiwan,1,0,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BAH,Bahamas,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,CIV,Ivory Coast,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,IOA,Individual Olympic Athletes,1,0,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,FIJ,Fiji,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,JOR,Jordan,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,KOS,Kosovo,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,PUR,Puerto Rico,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,SGP,,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,TJK,Tajikistan,1,0,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,MAS,Malaysia,0,4,1,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,MEX,Mexico,0,3,2,5,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ALG,Algeria,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,IRL,Ireland,0,2,0,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,LTU,Lithuania,0,1,3,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BUL,Bulgaria,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,VEN,Venezuela,0,1,2,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,IND,India,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,MGL,Mongolia,0,1,1,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,BDI,Burundi,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,GRN,Grenada,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,NIG,Niger,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,PHI,Philippines,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,QAT,Qatar,0,1,0,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,NOR,Norway,0,0,4,4,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,EGY,Egypt,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,TUN,Tunisia,0,0,3,3,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,ISR,Israel,0,0,2,2,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,AUT,Austria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,DOM,Dominican Republic,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,EST,Estonia,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,FIN,Finland,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,MAR,Morocco,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,NGR,Nigeria,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,POR,Portugal,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,TTO,Trinidad,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2016,Summer,UAE,United Arab Emirates,0,0,1,1,olympics_historico + noc_regions,historico_evento_deduplicado
+2024,Summer,USA,United States,40,44,42,126,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CHN,China,40,27,24,91,olympics_paris2024,paris2024_quadro_final
+2024,Summer,JPN,Japan,20,12,13,45,olympics_paris2024,paris2024_quadro_final
+2024,Summer,AUS,Australia,18,19,16,53,olympics_paris2024,paris2024_quadro_final
+2024,Summer,FRA,France,16,26,22,64,olympics_paris2024,paris2024_quadro_final
+2024,Summer,NED,Netherlands,15,7,12,34,olympics_paris2024,paris2024_quadro_final
+2024,Summer,GBR,Great Britain,14,22,29,65,olympics_paris2024,paris2024_quadro_final
+2024,Summer,KOR,South Korea,13,9,10,32,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ITA,Italy,12,13,15,40,olympics_paris2024,paris2024_quadro_final
+2024,Summer,GER,Germany,12,13,8,33,olympics_paris2024,paris2024_quadro_final
+2024,Summer,NZL,New Zealand,10,7,3,20,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CAN,Canada,9,7,11,27,olympics_paris2024,paris2024_quadro_final
+2024,Summer,UZB,Uzbekistan,8,2,3,13,olympics_paris2024,paris2024_quadro_final
+2024,Summer,HUN,Hungary,6,7,6,19,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ESP,Spain,5,4,9,18,olympics_paris2024,paris2024_quadro_final
+2024,Summer,SWE,Sweden,4,4,3,11,olympics_paris2024,paris2024_quadro_final
+2024,Summer,KEN,Kenya,4,2,5,11,olympics_paris2024,paris2024_quadro_final
+2024,Summer,NOR,Norway,4,1,3,8,olympics_paris2024,paris2024_quadro_final
+2024,Summer,IRL,Ireland,4,0,3,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,BRA,Brazil,3,7,10,20,olympics_paris2024,paris2024_quadro_final
+2024,Summer,IRI,Iran,3,6,3,12,olympics_paris2024,paris2024_quadro_final
+2024,Summer,UKR,Ukraine,3,5,4,12,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ROU,Romania,3,4,2,9,olympics_paris2024,paris2024_quadro_final
+2024,Summer,GEO,Georgia,3,3,1,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,BEL,Belgium,3,1,6,10,olympics_paris2024,paris2024_quadro_final
+2024,Summer,BUL,Bulgaria,3,1,3,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,SRB,Serbia,3,1,1,5,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CZE,Czech Republic,3,0,2,5,olympics_paris2024,paris2024_quadro_final
+2024,Summer,DEN,Denmark,2,2,5,9,olympics_paris2024,paris2024_quadro_final
+2024,Summer,AZE,Azerbaijan,2,2,3,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CRO,Croatia,2,2,3,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CUB,Cuba,2,1,6,9,olympics_paris2024,paris2024_quadro_final
+2024,Summer,BRN,Bahrain,2,1,1,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,SLO,Slovenia,2,1,0,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,TPE,Chinese Taipei,2,0,5,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,AUT,Austria,2,0,3,5,olympics_paris2024,paris2024_quadro_final
+2024,Summer,HKG,Hong Kong,2,0,2,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,PHI,Philippines,2,0,2,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ALG,Algeria,2,0,1,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,INA,Indonesia,2,0,1,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ISR,Israel,1,5,1,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,POL,Poland,1,4,5,10,olympics_paris2024,paris2024_quadro_final
+2024,Summer,KAZ,Kazakhstan,1,3,3,7,olympics_paris2024,paris2024_quadro_final
+2024,Summer,JAM,Jamaica,1,3,2,6,olympics_paris2024,paris2024_quadro_final
+2024,Summer,RSA,South Africa,1,3,2,6,olympics_paris2024,paris2024_quadro_final
+2024,Summer,THA,Thailand,1,3,2,6,olympics_paris2024,paris2024_quadro_final
+2024,Summer,AIN,Individual Neutral Athletes,1,3,1,5,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ETH,Ethiopia,1,3,0,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,SUI,Switzerland,1,2,5,8,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ECU,Ecuador,1,2,2,5,olympics_paris2024,paris2024_quadro_final
+2024,Summer,POR,Portugal,1,2,1,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,GRE,Greece,1,1,6,8,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ARG,Argentina,1,1,1,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,EGY,Egypt,1,1,1,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,TUN,Tunisia,1,1,1,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,BOT,Botswana,1,1,0,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CHI,Chile,1,1,0,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,LCA,Saint Lucia,1,1,0,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,UGA,Uganda,1,1,0,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,DOM,Dominican Republic,1,0,2,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,GUA,Guatemala,1,0,1,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,MAR,Morocco,1,0,1,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,DMA,Dominica,1,0,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,PAK,Pakistan,1,0,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,TUR,Turkey,0,3,5,8,olympics_paris2024,paris2024_quadro_final
+2024,Summer,MEX,Mexico,0,3,2,5,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ARM,Armenia,0,3,1,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,COL,Colombia,0,3,1,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,KGZ,Kyrgyzstan,0,2,4,6,olympics_paris2024,paris2024_quadro_final
+2024,Summer,PRK,North Korea,0,2,4,6,olympics_paris2024,paris2024_quadro_final
+2024,Summer,LTU,Lithuania,0,2,2,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,IND,India,0,1,5,6,olympics_paris2024,paris2024_quadro_final
+2024,Summer,MDA,Moldova,0,1,3,4,olympics_paris2024,paris2024_quadro_final
+2024,Summer,KOS,Kosovo,0,1,1,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CYP,Cyprus,0,1,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,FIJ,Fiji,0,1,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,JOR,Jordan,0,1,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,MGL,Mongolia,0,1,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,PAN,Panama,0,1,0,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,TJK,Tajikistan,0,0,3,3,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ALB,Albania,0,0,2,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,GRN,Grenada,0,0,2,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,MAS,Malaysia,0,0,2,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,PUR,Puerto Rico,0,0,2,2,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CPV,Cape Verde,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,CIV,Ivory Coast,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,PER,Peru,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,QAT,Qatar,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,EOR,Refugee Olympic Team,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,SIN,Singapore,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,SVK,Slovakia,0,0,1,1,olympics_paris2024,paris2024_quadro_final
+2024,Summer,ZAM,Zambia,0,0,1,1,olympics_paris2024,paris2024_quadro_final

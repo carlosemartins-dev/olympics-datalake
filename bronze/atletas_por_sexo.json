@@ -1,0 +1,35 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "atletas_por_sexo",
+  "camada": "bronze",
+  "fonte": "Agrupamento do olympics_historico",
+  "url_fonte": "",
+  "descricao": "Quantidade de atletas por sexo, ano e temporada nos Jogos de Verão.",
+  "formato": "Parquet e CSV",
+  "campos_principais": [
+    "ano",
+    "temporada",
+    "sexo",
+    "qtd_atletas",
+    "qtd_registros",
+    "qtd_nocs",
+    "qtd_modalidades",
+    "fonte"
+  ],
+  "chaves": [
+    "ano",
+    "temporada",
+    "sexo"
+  ],
+  "granularidade": "Uma linha por ano/temporada/sexo.",
+  "linhas": 57,
+  "colunas": 8,
+  "qualidade_dados": {
+    "sexos": [
+      "F",
+      "M"
+    ]
+  },
+  "observacoes": "Resumo calculado a partir do histórico; Paris 2024 não foi incluído porque o CSV raw utilizado para 2024 é agregado por medalhas, não por atleta."
+}

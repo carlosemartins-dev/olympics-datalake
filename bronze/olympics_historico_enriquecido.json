@@ -1,0 +1,42 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "olympics_historico_enriquecido",
+  "camada": "bronze",
+  "fonte": "JOIN entre olympics_historico e noc_regions",
+  "url_fonte": "",
+  "descricao": "Dados históricos com país/região adicionado por JOIN via código NOC.",
+  "formato": "Parquet",
+  "campos_principais": [
+    "ID",
+    "Name",
+    "Sex",
+    "Age",
+    "Height",
+    "Weight",
+    "Team",
+    "NOC",
+    "Games",
+    "Year",
+    "Season",
+    "City",
+    "Sport",
+    "Event",
+    "Medal",
+    "pais_region",
+    "observacao_noc"
+  ],
+  "chaves": [
+    "ID",
+    "Year",
+    "NOC",
+    "Event"
+  ],
+  "granularidade": "Uma linha por atleta em um evento olímpico, enriquecida com país/região.",
+  "linhas": 271116,
+  "colunas": 17,
+  "qualidade_dados": {
+    "nocs_sem_pais_region": 370
+  },
+  "observacoes": "Campo Medal nulo foi padronizado para Sem medalha na camada bronze enriquecida."
+}

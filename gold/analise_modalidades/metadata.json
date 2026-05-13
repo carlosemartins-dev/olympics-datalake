@@ -1,0 +1,25 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "modalidades_top15",
+  "camada": "gold",
+  "fonte": "bronze/modalidades_1896_2024.parquet",
+  "url_fonte": "",
+  "descricao": "Top 15 modalidades com maior quantidade acumulada de eventos no histórico olímpico de verão.",
+  "formato": "CSV e Parquet",
+  "campos_principais": [
+    "modalidade",
+    "qtd_eventos",
+    "qtd_atletas"
+  ],
+  "chaves": [
+    "modalidade"
+  ],
+  "granularidade": "Uma linha por modalidade.",
+  "linhas": 15,
+  "colunas": 3,
+  "qualidade_dados": {
+    "modalidades_analisadas": 53
+  },
+  "observacoes": "Registro agregado de Paris 2024 foi excluído do ranking para não distorcer a quebra histórica por modalidade."
+}

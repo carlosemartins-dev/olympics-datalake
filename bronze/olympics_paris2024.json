@@ -1,0 +1,30 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "olympics_paris2024",
+  "camada": "bronze",
+  "fonte": "raw/olympics_paris2024.csv",
+  "url_fonte": "",
+  "descricao": "Arquivo olympics_paris2024 convertido para Parquet.",
+  "formato": "Parquet",
+  "campos_principais": [
+    "ano",
+    "temporada",
+    "rank",
+    "noc",
+    "pais",
+    "ouro",
+    "prata",
+    "bronze",
+    "total",
+    "oficial_ioc"
+  ],
+  "chaves": [],
+  "granularidade": "Mesma granularidade da fonte raw.",
+  "linhas": 92,
+  "colunas": 10,
+  "qualidade_dados": {
+    "duplicatas_linha": 0
+  },
+  "observacoes": "Conversão direta do CSV bruto para Parquet, sem alteração semântica."
+}

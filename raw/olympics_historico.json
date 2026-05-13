@@ -1,0 +1,43 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "olympics_historico",
+  "camada": "raw",
+  "fonte": "Kaggle - 120 years of Olympic history: athletes and results; espelho GitHub usado para download direto",
+  "url_fonte": "https://www.kaggle.com/datasets/heesoo37/120-years-of-olympic-history-athletes-and-results",
+  "descricao": "Dados brutos de atletas e resultados olímpicos modernos, com registros por atleta-evento, cobrindo principalmente 1896 a 2016.",
+  "formato": "CSV",
+  "campos_principais": [
+    "ID",
+    "Name",
+    "Sex",
+    "Age",
+    "Height",
+    "Weight",
+    "Team",
+    "NOC",
+    "Games",
+    "Year",
+    "Season",
+    "City",
+    "Sport",
+    "Event",
+    "Medal"
+  ],
+  "chaves": [
+    "ID",
+    "Year",
+    "Season",
+    "NOC",
+    "Sport",
+    "Event"
+  ],
+  "granularidade": "Uma linha por atleta em um evento olímpico.",
+  "linhas": 271116,
+  "colunas": 15,
+  "qualidade_dados": {
+    "valores_nulos_medal": 231333,
+    "duplicatas_linha": 1385
+  },
+  "observacoes": "Valores nulos em Medal indicam participação sem medalha; mantidos na camada raw."
+}

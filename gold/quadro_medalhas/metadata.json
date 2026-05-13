@@ -1,0 +1,33 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "quadro_medalhas_2024",
+  "camada": "gold",
+  "fonte": "bronze/olympics_paris2024.parquet",
+  "url_fonte": "",
+  "descricao": "Quadro de medalhas de Paris 2024 pronto para consumo e visualização.",
+  "formato": "CSV e Parquet",
+  "campos_principais": [
+    "ano",
+    "temporada",
+    "rank",
+    "noc",
+    "pais",
+    "ouro",
+    "prata",
+    "bronze",
+    "total",
+    "oficial_ioc"
+  ],
+  "chaves": [
+    "ano",
+    "noc"
+  ],
+  "granularidade": "Uma linha por país/NOC.",
+  "linhas": 92,
+  "colunas": 10,
+  "qualidade_dados": {
+    "total_medalhas": 1044
+  },
+  "observacoes": "Inclui AIN com oficial_ioc=false para rastreabilidade."
+}

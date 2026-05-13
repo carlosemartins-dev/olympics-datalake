@@ -1,0 +1,23 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "noc_regions",
+  "camada": "bronze",
+  "fonte": "raw/noc_regions.csv",
+  "url_fonte": "",
+  "descricao": "Arquivo noc_regions convertido para Parquet.",
+  "formato": "Parquet",
+  "campos_principais": [
+    "NOC",
+    "region",
+    "notes"
+  ],
+  "chaves": [],
+  "granularidade": "Mesma granularidade da fonte raw.",
+  "linhas": 230,
+  "colunas": 3,
+  "qualidade_dados": {
+    "duplicatas_linha": 0
+  },
+  "observacoes": "Conversão direta do CSV bruto para Parquet, sem alteração semântica."
+}

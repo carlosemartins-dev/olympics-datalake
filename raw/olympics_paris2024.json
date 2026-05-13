@@ -1,0 +1,34 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "olympics_paris2024",
+  "camada": "raw",
+  "fonte": "Tabela pública de medalhas Paris 2024, consistente com ordenação convencional do IOC",
+  "url_fonte": "https://en.wikipedia.org/wiki/2024_Summer_Olympics_medal_table",
+  "descricao": "Quadro final de medalhas por NOC/país nos Jogos Olímpicos de Paris 2024.",
+  "formato": "CSV",
+  "campos_principais": [
+    "ano",
+    "temporada",
+    "rank",
+    "noc",
+    "pais",
+    "ouro",
+    "prata",
+    "bronze",
+    "total",
+    "oficial_ioc"
+  ],
+  "chaves": [
+    "ano",
+    "noc"
+  ],
+  "granularidade": "Uma linha por NOC/país no quadro de medalhas final de 2024.",
+  "linhas": 92,
+  "colunas": 10,
+  "qualidade_dados": {
+    "total_medalhas_incluindo_ain": 1044,
+    "registros_nao_oficiais_ioc": 1
+  },
+  "observacoes": "AIN foi mantido para rastreabilidade, marcado como oficial_ioc=false."
+}

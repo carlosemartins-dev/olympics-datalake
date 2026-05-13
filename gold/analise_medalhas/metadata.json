@@ -1,0 +1,28 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "medalhas_summary",
+  "camada": "gold",
+  "fonte": "bronze/medalhas_1896_2024.parquet",
+  "url_fonte": "",
+  "descricao": "Ranking consolidado de medalhas por país/NOC nos Jogos Olímpicos de Verão, incluindo Paris 2024.",
+  "formato": "CSV e Parquet",
+  "campos_principais": [
+    "noc",
+    "pais",
+    "ouro",
+    "prata",
+    "bronze",
+    "total"
+  ],
+  "chaves": [
+    "noc"
+  ],
+  "granularidade": "Uma linha por país/NOC no acumulado histórico.",
+  "linhas": 158,
+  "colunas": 6,
+  "qualidade_dados": {
+    "maior_total_medalhas": 2544
+  },
+  "observacoes": "Contagem histórica deduplicada por evento/NOC para reduzir distorção de esportes coletivos."
+}

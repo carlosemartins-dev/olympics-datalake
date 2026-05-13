@@ -1,0 +1,32 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "modalidades_1896_2024",
+  "camada": "bronze",
+  "fonte": "Agrupamento do olympics_historico; Paris 2024 agregado adicionado manualmente a partir do quadro público",
+  "url_fonte": "",
+  "descricao": "Resumo de modalidades/esportes por ano nos Jogos de Verão.",
+  "formato": "Parquet e CSV",
+  "campos_principais": [
+    "ano",
+    "temporada",
+    "modalidade",
+    "qtd_eventos",
+    "qtd_atletas",
+    "qtd_nocs",
+    "fonte",
+    "observacao"
+  ],
+  "chaves": [
+    "ano",
+    "temporada",
+    "modalidade"
+  ],
+  "granularidade": "Uma linha por ano/modalidade no histórico; uma linha agregada para Paris 2024.",
+  "linhas": 673,
+  "colunas": 8,
+  "qualidade_dados": {
+    "registro_agregado_2024": 1
+  },
+  "observacoes": "A quebra por modalidade de Paris 2024 não está no CSV raw escolhido; por isso foi registrada como resumo agregado."
+}

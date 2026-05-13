@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schema de metadados do Data Lake Olímpico",
+  "type": "object",
+  "required": [
+    "nome_dataset",
+    "camada",
+    "fonte",
+    "descricao",
+    "campos_principais",
+    "data_coleta",
+    "observacoes"
+  ],
+  "properties": {
+    "nome_dataset": {
+      "type": "string"
+    },
+    "camada": {
+      "type": "string",
+      "enum": [
+        "raw",
+        "bronze",
+        "gold"
+      ]
+    },
+    "fonte": {
+      "type": "string"
+    },
+    "url_fonte": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "formato": {
+      "type": "string"
+    },
+    "campos_principais": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "chaves": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "granularidade": {
+      "type": "string"
+    },
+    "data_coleta": {
+      "type": "string",
+      "format": "date"
+    },
+    "linhas": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "colunas": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "qualidade_dados": {
+      "type": "object"
+    },
+    "observacoes": {
+      "type": "string"
+    }
+  }
+}

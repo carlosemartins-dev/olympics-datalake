@@ -1,0 +1,37 @@
+{
+  "data_coleta": "2026-05-13",
+  "licenca_uso": "Uso educacional. Verificar termos das fontes originais antes de publicar redistribuições integrais.",
+  "nome_dataset": "medalhas_1896_2024",
+  "camada": "bronze",
+  "fonte": "Integração olympics_historico + noc_regions + olympics_paris2024",
+  "url_fonte": "",
+  "descricao": "Tabela integrada de medalhas por ano, NOC e país, combinando histórico 1896-2016 e Paris 2024.",
+  "formato": "Parquet e CSV",
+  "campos_principais": [
+    "ano",
+    "temporada",
+    "noc",
+    "pais",
+    "ouro",
+    "prata",
+    "bronze",
+    "total",
+    "fonte",
+    "tipo_registro"
+  ],
+  "chaves": [
+    "ano",
+    "temporada",
+    "noc"
+  ],
+  "granularidade": "Uma linha por ano/temporada/NOC.",
+  "linhas": 1367,
+  "colunas": 10,
+  "qualidade_dados": {
+    "anos_min_max": [
+      1896,
+      2024
+    ]
+  },
+  "observacoes": "Para o histórico, medalhas de esportes coletivos foram deduplicadas por Year/Season/NOC/Sport/Event/Medal. Arquivos medalhas_1986_2024.* foram mantidos como alias por causa do enunciado, mas o período correto é 1896-2024."
+}

@@ -1,0 +1,50 @@
+{
+  "gerado_em": "2026-05-13",
+  "raw": {
+    "olympics_historico": {
+      "linhas": 271116,
+      "colunas": 15,
+      "anos": [
+        1896,
+        2016
+      ]
+    },
+    "noc_regions": {
+      "linhas": 230,
+      "colunas": 3
+    },
+    "olympics_paris2024": {
+      "linhas": 92,
+      "colunas": 10
+    }
+  },
+  "bronze": {
+    "medalhas_1896_2024": {
+      "linhas": 1367,
+      "anos": [
+        1896,
+        2024
+      ]
+    },
+    "modalidades_1896_2024": {
+      "linhas": 673
+    },
+    "atletas_por_sexo": {
+      "linhas": 57
+    }
+  },
+  "gold": {
+    "quadro_medalhas_2024": {
+      "linhas": 92
+    },
+    "medalhas_summary": {
+      "linhas": 158
+    },
+    "modalidades_top15": {
+      "linhas": 15
+    },
+    "atletas_por_sexo_summary": {
+      "linhas": 29
+    }
+  }
+}
